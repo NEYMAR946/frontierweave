@@ -1,0 +1,248 @@
+{
+  "schema": "frontierweave.layout/1",
+  "generator": "corridor-v1",
+  "building_id": "demo-building",
+  "seed": 42,
+  "footprint": [
+    18.0,
+    14.0
+  ],
+  "hall": [
+    0,
+    6.0,
+    18.0,
+    2.0
+  ],
+  "rooms": [
+    {
+      "id": "room-0",
+      "purpose": "kitchen",
+      "rect": [
+        0.0,
+        0.0,
+        6.0,
+        6.0
+      ],
+      "door": [
+        3.0,
+        6.0
+      ],
+      "furniture": [
+        {
+          "asset": "original-box",
+          "rect": [
+            0.4,
+            0.4,
+            1.2,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "room-1",
+      "purpose": "study",
+      "rect": [
+        6.0,
+        0.0,
+        6.0,
+        6.0
+      ],
+      "door": [
+        9.0,
+        6.0
+      ],
+      "furniture": [
+        {
+          "asset": "original-box",
+          "rect": [
+            6.4,
+            0.4,
+            1.2,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "room-2",
+      "purpose": "kitchen",
+      "rect": [
+        12.0,
+        0.0,
+        6.0,
+        6.0
+      ],
+      "door": [
+        15.0,
+        6.0
+      ],
+      "furniture": [
+        {
+          "asset": "original-box",
+          "rect": [
+            12.4,
+            0.4,
+            1.2,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "room-3",
+      "purpose": "study",
+      "rect": [
+        0.0,
+        8.0,
+        6.0,
+        6.0
+      ],
+      "door": [
+        3.0,
+        8.0
+      ],
+      "furniture": [
+        {
+          "asset": "original-box",
+          "rect": [
+            0.4,
+            12.6,
+            1.2,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "room-4",
+      "purpose": "workshop",
+      "rect": [
+        6.0,
+        8.0,
+        6.0,
+        6.0
+      ],
+      "door": [
+        9.0,
+        8.0
+      ],
+      "furniture": [
+        {
+          "asset": "original-box",
+          "rect": [
+            6.4,
+            12.6,
+            1.2,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "room-5",
+      "purpose": "bedroom",
+      "rect": [
+        12.0,
+        8.0,
+        6.0,
+        6.0
+      ],
+      "door": [
+        15.0,
+        8.0
+      ],
+      "furniture": [
+        {
+          "asset": "original-box",
+          "rect": [
+            12.4,
+            12.6,
+            1.2,
+            1.0
+          ]
+        }
+      ]
+    }
+  ],
+  "doors": [
+    {
+      "connects": [
+        "outside",
+        "hall"
+      ],
+      "at": [
+        0,
+        7.0
+      ],
+      "width": 1.2
+    },
+    {
+      "connects": [
+        "hall",
+        "room-0"
+      ],
+      "at": [
+        3.0,
+        6.0
+      ],
+      "width": 1.0
+    },
+    {
+      "connects": [
+        "hall",
+        "room-1"
+      ],
+      "at": [
+        9.0,
+        6.0
+      ],
+      "width": 1.0
+    },
+    {
+      "connects": [
+        "hall",
+        "room-2"
+      ],
+      "at": [
+        15.0,
+        6.0
+      ],
+      "width": 1.0
+    },
+    {
+      "connects": [
+        "hall",
+        "room-3"
+      ],
+      "at": [
+        3.0,
+        8.0
+      ],
+      "width": 1.0
+    },
+    {
+      "connects": [
+        "hall",
+        "room-4"
+      ],
+      "at": [
+        9.0,
+        8.0
+      ],
+      "width": 1.0
+    },
+    {
+      "connects": [
+        "hall",
+        "room-5"
+      ],
+      "at": [
+        15.0,
+        8.0
+      ],
+      "width": 1.0
+    }
+  ],
+  "inference_executed": false
+}

@@ -1,0 +1,45 @@
+test_export_contains_geometry_and_no_external_assets (test_adapter_http.AdapterTests.test_export_contains_geometry_and_no_external_assets) ... FAIL
+test_bad_json_oversize_and_path_traversal_reject (test_adapter_http.HTTPTests.test_bad_json_oversize_and_path_traversal_reject) ... FAIL
+test_home_has_selected_menu_and_no_external_script (test_adapter_http.HTTPTests.test_home_has_selected_menu_and_no_external_script) ... FAIL
+test_phone_purchase_is_real_and_cross_origin_is_blocked (test_adapter_http.HTTPTests.test_phone_purchase_is_real_and_cross_origin_is_blocked) ... FAIL
+
+======================================================================
+FAIL: test_export_contains_geometry_and_no_external_assets (test_adapter_http.AdapterTests.test_export_contains_geometry_and_no_external_assets)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<project>\tests\test_adapter_http.py", line 14, in test_export_contains_geometry_and_no_external_assets
+    self.assertIsNotNone(result,"export must write glTF")
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: unexpectedly None : export must write glTF
+
+======================================================================
+FAIL: test_bad_json_oversize_and_path_traversal_reject (test_adapter_http.HTTPTests.test_bad_json_oversize_and_path_traversal_reject)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<project>\tests\test_adapter_http.py", line 30, in setUp
+    self.assertIsNotNone(self.server,"loopback HTTP server required")
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: unexpectedly None : loopback HTTP server required
+
+======================================================================
+FAIL: test_home_has_selected_menu_and_no_external_script (test_adapter_http.HTTPTests.test_home_has_selected_menu_and_no_external_script)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<project>\tests\test_adapter_http.py", line 30, in setUp
+    self.assertIsNotNone(self.server,"loopback HTTP server required")
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: unexpectedly None : loopback HTTP server required
+
+======================================================================
+FAIL: test_phone_purchase_is_real_and_cross_origin_is_blocked (test_adapter_http.HTTPTests.test_phone_purchase_is_real_and_cross_origin_is_blocked)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<project>\tests\test_adapter_http.py", line 30, in setUp
+    self.assertIsNotNone(self.server,"loopback HTTP server required")
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: unexpectedly None : loopback HTTP server required
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.006s
+
+FAILED (failures=4)

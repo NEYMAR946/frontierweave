@@ -1,0 +1,29 @@
+name: Reference tests
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  reference:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python: ["3.11", "3.14"]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python run.py verify --label ci
+      - run: python run.py demo --out evidence/local/ci-demo
+      - run: python tools/check_release.py --verify evidence/PUBLISH_SOURCE_MANIFEST_20261127.json
+      - run: node --check src/frontierweave/web/app.js
+      - run: node tools/check_web.js
+      - run: python tools/check_wheel.py --out evidence/local/ci-wheel
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: evidence-${{ matrix.os }}-${{ matrix.python }}
+          path: |
+            evidence/tests/
+            evidence/local/ci-wheel/

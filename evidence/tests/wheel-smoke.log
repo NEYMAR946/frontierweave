@@ -1,0 +1,22 @@
+build
+Processing .\source
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: frontierweave
+  Building wheel for frontierweave (pyproject.toml): started
+  Building wheel for frontierweave (pyproject.toml): finished with status 'done'
+  Created wheel for frontierweave: filename=frontierweave-0.1.0-py3-none-any.whl size=15326 sha256=3eb42ccd1363da70f9cb36dc0f519f0c2b4c7ba956427f55f72db9ce76f9859a
+  Stored in directory: <home>\AppData\Local\Temp\pip-ephem-wheel-cache-dgw8c4h_\wheels\40\6e\03\fe6281acd468ce1527a0011c1acc86f2284fca07f97ed98da7
+Successfully built frontierweave
+
+install
+Processing .\dist\frontierweave-0.1.0-py3-none-any.whl
+Installing collected packages: frontierweave
+Successfully installed frontierweave-0.1.0
+
+installed_http
+installed-wheel-ui-ok: / /app.js /style.css /api/state

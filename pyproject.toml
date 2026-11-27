@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "frontierweave"
+version = "0.1.0"
+description = "Engine-neutral open-world reference experiments, initiated by RPF"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [{name = "RPF and contributors"}]
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+frontierweave = ["web/*.html", "web/*.js", "web/*.css"]

@@ -1,0 +1,11 @@
+{
+  "workload": "200 independent 18x14m procedural layouts",
+  "python": "3.14.6",
+  "samples": 200,
+  "p50_ms": 0.023950007744133472,
+  "p95_ms": 0.0323000131174922,
+  "max_ms": 0.1058999914675951,
+  "gpu_tested": false,
+  "ai_inference_executed": false,
+  "target_6700xt_validated": false
+}

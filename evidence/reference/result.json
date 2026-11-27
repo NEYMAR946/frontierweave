@@ -1,0 +1,62 @@
+{
+  "scenario": "interior-revisit-and-phone-business/1",
+  "seed": 42,
+  "rooms": 6,
+  "economy_commands": [
+    {
+      "schema": "frontierweave.command/1",
+      "command_id": "demo-buy",
+      "action": "buy",
+      "state": {
+        "cash_cents": 70000,
+        "energy": 10,
+        "goods": 0,
+        "ore": 10,
+        "owned": true,
+        "ticks": 0
+      },
+      "replayed": false
+    },
+    {
+      "schema": "frontierweave.command/1",
+      "command_id": "demo-produce",
+      "action": "produce",
+      "state": {
+        "cash_cents": 69900,
+        "energy": 9,
+        "goods": 1,
+        "ore": 8,
+        "owned": true,
+        "ticks": 1
+      },
+      "replayed": false
+    },
+    {
+      "schema": "frontierweave.command/1",
+      "command_id": "demo-sell",
+      "action": "sell",
+      "state": {
+        "cash_cents": 70400,
+        "energy": 9,
+        "goods": 0,
+        "ore": 8,
+        "owned": true,
+        "ticks": 1
+      },
+      "replayed": false
+    }
+  ],
+  "final_state": {
+    "cash_cents": 70400,
+    "energy": 9,
+    "goods": 0,
+    "ore": 8,
+    "owned": true,
+    "ticks": 1
+  },
+  "restart_layout_equal": true,
+  "replay_did_not_debit": true,
+  "inference_executed": false,
+  "gpu_tested": false,
+  "gltf_validation": "structural tests only"
+}

@@ -1,0 +1,23 @@
+test_export_contains_geometry_and_no_external_assets (test_adapter_http.AdapterTests.test_export_contains_geometry_and_no_external_assets) ... ok
+test_bad_json_oversize_and_path_traversal_reject (test_adapter_http.HTTPTests.test_bad_json_oversize_and_path_traversal_reject) ... ok
+test_home_has_selected_menu_and_no_external_script (test_adapter_http.HTTPTests.test_home_has_selected_menu_and_no_external_script) ... ok
+test_phone_purchase_is_real_and_cross_origin_is_blocked (test_adapter_http.HTTPTests.test_phone_purchase_is_real_and_cross_origin_is_blocked) ... ok
+test_buy_produce_sell_is_exact_and_survives_reopen (test_economy.EconomyTests.test_buy_produce_sell_is_exact_and_survives_reopen) ... ok
+test_concurrent_duplicate_buy_debits_once (test_economy.EconomyTests.test_concurrent_duplicate_buy_debits_once) ... ok
+test_failed_commands_leave_state_unchanged (test_economy.EconomyTests.test_failed_commands_leave_state_unchanged) ... ok
+test_phone_rejects_unknown_app_and_extra_fields (test_economy.EconomyTests.test_phone_rejects_unknown_app_and_extra_fields) ... ok
+test_replay_is_durable_and_conflicting_payload_rejects (test_economy.EconomyTests.test_replay_is_durable_and_conflicting_payload_rejects) ... ok
+test_dwell_requires_continuous_presence_and_resets (test_interiors.InteriorsTests.test_dwell_requires_continuous_presence_and_resets) ... ok
+test_every_room_is_reachable_from_outside (test_interiors.InteriorsTests.test_every_room_is_reachable_from_outside) ... ok
+test_generation_is_stable_and_geometry_is_inside_footprint (test_interiors.InteriorsTests.test_generation_is_stable_and_geometry_is_inside_footprint) ... ok
+test_invalid_footprints_and_untrusted_intents_reject (test_interiors.InteriorsTests.test_invalid_footprints_and_untrusted_intents_reject) ... ok
+test_layout_persists_and_conflicting_footprint_rejects (test_interiors.InteriorsTests.test_layout_persists_and_conflicting_footprint_rejects) ... ok
+test_ui_assets_are_available_as_package_resources (test_review_regressions.PackageTests.test_ui_assets_are_available_as_package_resources) ... ok
+test_explicit_leave_resets_dwell (test_review_regressions.PresenceTests.test_explicit_leave_resets_dwell) ... ok
+test_new_browser_visit_cannot_inherit_another_visits_dwell (test_review_regressions.PresenceTests.test_new_browser_visit_cannot_inherit_another_visits_dwell) ... ok
+test_silence_resets_dwell_then_continuous_presence_succeeds (test_review_regressions.PresenceTests.test_silence_resets_dwell_then_continuous_presence_succeeds) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 3.682s
+
+OK

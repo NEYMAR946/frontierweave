@@ -1,0 +1,1 @@
+PASS: ready keeps explicit leave; leave resets same visit; re-entry gets new visit; stale response ignored; hidden page leaves.

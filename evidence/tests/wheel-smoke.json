@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "stages": {
+    "build": 0,
+    "install": 0,
+    "installed_http": 0
+  },
+  "python": "3.14.6",
+  "wheel_sha256": "3eb42ccd1363da70f9cb36dc0f519f0c2b4c7ba956427f55f72db9ce76f9859a",
+  "source_tree_imported": false,
+  "routes": [
+    "/",
+    "/app.js",
+    "/style.css",
+    "/api/state"
+  ],
+  "log_sha256": "279acd12b5ccbdd27a2175d16260d5e187cc5028a211eab9d7fa286d51e72a1f"
+}
