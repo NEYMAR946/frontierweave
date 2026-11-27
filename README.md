@@ -6,6 +6,8 @@ Founded by RPF · Built by Humanity
 
 [GitHub repository](https://github.com/NEYMAR946/frontierweave) · [Independent review and test evidence](docs/REVIEW_20261127.md)
 
+**Two current directions:** open more rooms/spaces, and connect phone-led property ownership to generated interiors and different lived experiences. Begin with phone → unlock/buy property → open entrance → generated interior → save/revisit. Further systems remain an imagination horizon. See [2026-11-28 focus clarification](docs/FOCUS_20261128.md). This property integration is still planned; the published reference below demonstrates procedural rooms and a phone workshop loop.
+
 FrontierWeave is an independent open-source initiative exploring the next decade of open-world experiences through AI, human creativity and collaboration.
 
 **We see this as a key undertaking connecting humanity's inner world and the real world.** Our goal is to give imagination and choices a form people can experience and create together. The mission is ambitious; progress is reported through runnable results, not completion percentages.
@@ -42,6 +44,8 @@ This is an early reference prototype, **not a complete 3D game**. The current ge
 See [module contracts](modules/README.md), [architecture](docs/ARCHITECTURE.md), [evidence](evidence/README.md) and [known limitations](docs/STATUS.md).
 
 ## Collaborate
+Start in our [imagination space](docs/IMAGINATION_SPACE.md) or read the [open developer invitation](docs/drafts/DEVELOPER_INVITATION.md). Bring the experience you wish games offered, even if it reaches beyond our current two directions. [Share an idea](https://github.com/NEYMAR946/frontierweave/issues/new?template=imagination_idea.md).
+
 We welcome code, systems design, original art, experiments, accessibility testing and ideas. We respect other projects and encourage collaboration rather than competition. You need not leave your existing project to contribute.
 
 Use the bug and proposal templates, discuss significant interface changes through an RFC, and attach actual reproduction evidence. Founding-contributor recognition records real contributions and requires each person's consent. No invitations are sent automatically.

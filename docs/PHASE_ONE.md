@@ -1,5 +1,7 @@
 # Phase One: Begin with the Open Worlds We Dream About
 ## Project 001 — Beyond the Open World
+> **Founder focus clarification, 2026-11-28:** Two current directions: open more rooms/spaces, and connect phone-led property ownership to generated interiors and different lived circumstances. Begin with phone unlock/purchase → entrance → interior → save/revisit. Goods/delivery, careers, mayorship/elections, vehicles and further ideas remain an imagination horizon. See [current focus](FOCUS_20261128.md). The original vision below remains intact and does not order every direction into simultaneous development.
+
 Around the world, enthusiasm for GTA VI has brought people together to imagine the next generation of open worlds. We welcome these game lovers, and creators from every other community, as fellow builders of our first experiments.
 
 **Behind each door, a world worth exploring.** Use AI-assisted planning, procedural generation and licensed modular materials to construct interiors when a player wants to explore.

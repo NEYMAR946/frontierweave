@@ -16,7 +16,7 @@ jobs:
           python-version: ${{ matrix.python }}
       - run: python run.py verify --label ci
       - run: python run.py demo --out evidence/local/ci-demo
-      - run: python tools/check_release.py --verify evidence/PUBLISH_SOURCE_MANIFEST_20261127.json
+      - run: python tools/check_release.py --verify evidence/PUBLISH_SOURCE_MANIFEST_20261128.json
       - run: node --check src/frontierweave/web/app.js
       - run: node tools/check_web.js
       - run: python tools/check_wheel.py --out evidence/local/ci-wheel

@@ -6,6 +6,8 @@ Founded by RPF · Built by Humanity
 
 [GitHub 开源仓库](https://github.com/NEYMAR946/frontierweave) · [独立审阅与测试证据](docs/REVIEW_20261127.md)
 
+**当前两条主线：** 打开更多房间与空间；通过游戏内手机解锁、购买并构筑房产，与生成室内联动，实际享受拥有的空间与不同人生。第一段相连体验从“手机找房 → 解锁/购买 → 开门 → 生成室内 → 保存重访”开始。其余设想先保留为想象空间。详见[2026-11-28 重点澄清](docs/FOCUS_20261128.zh-CN.md)。这段房产联动仍待实现；下方已发布原型是程序化房间与手机工坊参考流程。
+
 FrontierWeave（Frontier + Weave，交织生长的世界边界）是一项独立开源事业：结合人工智能、开源技术与全球创造者的智慧，探索未来十年的开放世界体验。
 
 **这是一项连接人类精神世界与现实世界的关键事业。** 我们希望让人的想象与选择，成为能够被共同体验、持续演进的世界。愿景不替代验证，进展以真实运行、测试日志与演示为依据。
@@ -32,6 +34,8 @@ python run.py serve --port 8769
 优先采用成熟开源引擎、图形接口和生成技术，先调查再引入。Godot 为首个计划适配对象；当前只有 glTF 交换层，不能宣称已跨引擎运行。详见[架构](docs/ARCHITECTURE.md)、[研究](docs/REUSE_RESEARCH.md)、[测试证据](evidence/README.md)。
 
 ## 一起建设
+欢迎进入[想象空间](docs/IMAGINATION_SPACE.zh-CN.md)，阅读[公开开发者邀请](docs/drafts/DEVELOPER_INVITATION.zh-CN.md)，或[留下一个点子](https://github.com/NEYMAR946/frontierweave/issues/new?template=imagination_idea.md)。你希望游戏里出现的体验，即使超出当前两条主线，也可以在这里共同思考、做小实验。
+
 尊重同行，鼓励协作。贡献不只包括代码，也包括设计、原创素材、实验、可访问性测试与反馈。不要求任何人放弃原有项目。重大功能先提 RFC；创始贡献者名录仅记录真实贡献，并征得本人同意。
 
 邀请函先准备、后审核；不自动发送私信，不把候选人写成已加入成员。个人私聊和内部联络档案不进入公开仓库。
