@@ -44,6 +44,8 @@ This is an early reference prototype, **not a complete 3D game**. The current ge
 See [module contracts](modules/README.md), [architecture](docs/ARCHITECTURE.md), [evidence](evidence/README.md) and [known limitations](docs/STATUS.md).
 
 ## Collaborate
+
+New: [verified MOD prior art and licence boundaries](docs/MOD_PRIOR_ART_20261129.md), [runnable MIT WFC experiment](experiments/wfc-interiors/README.md), and [third-party notices](THIRD_PARTY_NOTICES.md). Phone/property interaction has prior art in SPA II; our integrated generated-property experience remains in development.
 Start in our [imagination space](docs/IMAGINATION_SPACE.md) or read the [open developer invitation](docs/drafts/DEVELOPER_INVITATION.md). Bring the experience you wish games offered, even if it reaches beyond our current two directions. [Share an idea](https://github.com/NEYMAR946/frontierweave/issues/new?template=imagination_idea.md).
 
 We welcome code, systems design, original art, experiments, accessibility testing and ideas. We respect other projects and encourage collaboration rather than competition. You need not leave your existing project to contribute.

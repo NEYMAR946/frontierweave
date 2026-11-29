@@ -1,0 +1,21 @@
+{
+  "repository": "https://github.com/kchapelier/wavefunctioncollapse",
+  "commit": "f1374ee2c04d197afe6d01652f87663a68cbf6a5",
+  "license": "MIT",
+  "copyright": "Copyright (c) 2014 Kevin Chapelier",
+  "files": [
+    "overlapping-model.js",
+    "model.js",
+    "random-indice.js",
+    "LICENSE"
+  ],
+  "sha256": {
+    "LICENSE": "a4600358bab70a22a8f5458402e2e7faf4e7b4835ac1ed07afa4d3d2698174a7",
+    "model.js": "7125f6135b7aa05c60cbb511c31024aae1469af7c89c92cfd7ef40f1c7d22145",
+    "overlapping-model.js": "febde9578cbdad13895d100c3272864328444d9e60b5732f9dd5130350f8804e",
+    "random-indice.js": "98dda31dd0e59ff13b375eab53289202f21f959eef7f071bc5c8ca15a9219bf3"
+  },
+  "runtime_dependencies": [],
+  "asset_policy": "Only code and licence imported. The 7x7 binary sample in room.js is original FrontierWeave data.",
+  "scope": "Isolated offline experiment, not installed in Python runtime and not GTA integration"
+}

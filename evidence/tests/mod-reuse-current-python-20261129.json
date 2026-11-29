@@ -1,0 +1,9 @@
+{
+  "tests": 20,
+  "failures": 0,
+  "errors": 0,
+  "passed": true,
+  "elapsed_seconds": 4.5125,
+  "python": "3.14.6",
+  "log_sha256": "e7dbd4b83a90dd640b7c91b596873af8d2a4362cbac3810e50241090b87d58c1"
+}

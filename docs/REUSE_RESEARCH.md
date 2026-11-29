@@ -1,4 +1,6 @@
 # Reuse research / 可复用技术
+
+2026-11-29 update: [original MOD capability/licence review](MOD_PRIOR_ART_20261129.md) and [actually run MIT WFC experiment](../experiments/wfc-interiors/README.md). The table below is the earlier candidate review; actual adoption is scoped to the new experiment.
 Reviewed primary sources 2026-11-25. None of these projects is a project partner, dependency or tested integration merely by being listed.
 | Candidate | Verified source | Intended reuse / review boundary |
 |---|---|---|

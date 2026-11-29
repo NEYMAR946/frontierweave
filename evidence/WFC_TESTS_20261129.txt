@@ -1,0 +1,14 @@
+✔ the offline WFC room experiment exists (0.9627ms)
+✔ walkability validator accepts a literal connected room and rejects isolation (4.349ms)
+✔ same seed replays; accepted rooms have connected doors and floors (18.1066ms)
+✔ distinct seeds create more than one accepted layout (10.5582ms)
+✔ dimensions and seeds are bounded before allocation (0.7763ms)
+✔ pinned vendor files retain their audited SHA-256 bytes (3.4083ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 175.563

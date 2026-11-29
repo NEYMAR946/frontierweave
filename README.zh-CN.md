@@ -34,6 +34,8 @@ python run.py serve --port 8769
 优先采用成熟开源引擎、图形接口和生成技术，先调查再引入。Godot 为首个计划适配对象；当前只有 glTF 交换层，不能宣称已跨引擎运行。详见[架构](docs/ARCHITECTURE.md)、[研究](docs/REUSE_RESEARCH.md)、[测试证据](evidence/README.md)。
 
 ## 一起建设
+
+新增：[原始 MOD 成果与许可核对](docs/MOD_PRIOR_ART_20261129.md)、[已实际运行的 MIT WFC 实验](experiments/wfc-interiors/README.md)及[第三方声明](THIRD_PARTY_NOTICES.md)。SPA II 已有手机与房产联动；我们自己的生成式房产完整体验仍在开发中。
 欢迎进入[想象空间](docs/IMAGINATION_SPACE.zh-CN.md)，阅读[公开开发者邀请](docs/drafts/DEVELOPER_INVITATION.zh-CN.md)，或[留下一个点子](https://github.com/NEYMAR946/frontierweave/issues/new?template=imagination_idea.md)。你希望游戏里出现的体验，即使超出当前两条主线，也可以在这里共同思考、做小实验。
 
 尊重同行，鼓励协作。贡献不只包括代码，也包括设计、原创素材、实验、可访问性测试与反馈。不要求任何人放弃原有项目。重大功能先提 RFC；创始贡献者名录仅记录真实贡献，并征得本人同意。
